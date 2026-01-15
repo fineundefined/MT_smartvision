@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Главная тема приложения -->
+    <style name="Theme.StreamVision" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Прозрачный статус-бар, чтобы Compose сам красил всё -->
+        <item name="android:statusBarColor">@android:color/transparent</item>
+    </style>
+
+</resources>
